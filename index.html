@@ -1,103 +1,1132 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Fundación Sarayu: bienestar, formación y desarrollo integral de niños, niñas y adolescentes.">
-<title>Fundación Sarayu | Crecemos juntos</title>
-<style>
-:root{--navy:#17324d;--teal:#168b83;--coral:#f28b72;--gold:#f4c65e;--cream:#fffaf1;--ink:#253342}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-header{background:var(--cream);position:sticky;top:0;z-index:5;border-bottom:1px solid #eee}
-nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:800;font-size:1.15rem}
-.logo{width:48px;height:48px;border-radius:50%;background:#e7f3ee;display:grid;place-items:center;color:var(--teal);font-size:.7rem;text-align:center;border:2px dashed #8abeb3}
-.links{display:flex;gap:20px;flex-wrap:wrap}.links a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.92rem}
-.btn{display:inline-block;background:var(--coral);color:#fff!important;padding:12px 21px;border-radius:30px;text-decoration:none;font-weight:800;border:0}
-.hero{background:linear-gradient(120deg,#e8f5ef 0%,#fff5e6 100%);padding:78px 22px}
-.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.eyebrow{color:var(--teal);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.05;color:var(--navy);margin:12px 0 20px}
-h2{color:var(--navy);font-size:2rem;line-height:1.2;margin:0 0 16px}
-.hero p{font-size:1.15rem;max-width:620px}.hero-art{background:#fff;border-radius:32px;padding:34px;box-shadow:0 18px 45px #17324d18;text-align:center}
-.illustration{font-size:5rem;line-height:1.3}.hero-art strong{display:block;color:var(--teal);font-size:1.25rem}
-section{padding:72px 22px}.wrap{max-width:1120px;margin:auto}.intro{max-width:780px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
-.card{padding:25px;border-radius:22px;background:var(--cream);border:1px solid #f1eadf}
-.card .emoji{font-size:2rem}.card h3{color:var(--navy);margin:10px 0 7px}
-.alt{background:#f2f8f5}.two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.highlight{background:var(--navy);color:#fff;padding:32px;border-radius:26px}.highlight h2{color:#fff}
-.stats{display:flex;gap:25px;flex-wrap:wrap;margin-top:20px}.stat strong{font-size:2rem;color:var(--gold);display:block}
-.partners{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.tag{background:#e8f5ef;color:var(--navy);padding:10px 15px;border-radius:24px;font-weight:700}
-.donate{background:linear-gradient(120deg,#17324d,#205d67);color:#fff;text-align:center}
-.donate h2{color:#fff}.donate p{max-width:720px;margin:0 auto 22px}
-.donation-box{max-width:720px;margin:28px auto 0;background:#fff;color:var(--ink);padding:28px;border-radius:24px;text-align:left}
-.donation-box h3{color:var(--navy);margin-top:0}.donation-box ul{padding-left:22px}
-footer{background:#10283d;color:#eaf2f3;padding:35px 22px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
-small{color:#b9c9cf}.note{font-size:.88rem;color:#61717a}
-@media(max-width:760px){.hero-inner,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.links{display:none}.hero{padding:55px 20px}section{padding:55px 20px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Fundación Sarayu: bienestar, formación y desarrollo integral de niños, niñas y adolescentes.">
+  <title>Fundación Sarayu | Crecemos juntos</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <style>
+    :root {
+      --navy: #17324d;
+      --teal: #168b83;
+      --coral: #f28b72;
+      --coral-hover: #e2785e;
+      --gold: #f4c65e;
+      --cream: #fffaf1;
+      --ink: #253342;
+      --muted: #61717a;
+      --nequi: #200020;
+      --nequi-accent: #da0081;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      line-height: 1.6;
+      background: #fff
+    }
+
+    header {
+      background: var(--cream);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #eee
+    }
+
+    nav {
+      max-width: 1120px;
+      margin: auto;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1.15rem;
+      text-decoration: none
+    }
+
+    .logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(23, 50, 77, .14);
+      display: block;
+      flex-shrink: 0
+    }
+
+    .logo-sm {
+      width: 42px;
+      height: 42px
+    }
+
+    .links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap
+    }
+
+    .links a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .92rem
+    }
+
+    .links a:hover {
+      color: var(--teal)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--coral);
+      color: #fff !important;
+      padding: 12px 21px;
+      border-radius: 30px;
+      text-decoration: none;
+      font: inherit;
+      font-weight: 800;
+      border: 0;
+      cursor: pointer;
+      transition: background-color .15s ease, transform .15s ease;
+    }
+
+    .btn:hover {
+      background: var(--coral-hover);
+      transform: translateY(-1px)
+    }
+
+    .btn:focus-visible,
+    .icon-close:focus-visible,
+    .copy-btn:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 2px
+    }
+
+    .btn-secondary {
+      background: #e8f5ef;
+      color: var(--navy) !important
+    }
+
+    .btn-secondary:hover {
+      background: #d7ede3
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #e8f5ef 0%, #fff5e6 100%);
+      padding: 74px 22px
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 40px;
+      align-items: center
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: .8rem
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      color: var(--navy);
+      margin: 12px 0 20px
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 16px
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 620px
+    }
+
+    .hero-art {
+      background: #fff;
+      border-radius: 32px;
+      padding: 18px 18px 26px;
+      box-shadow: 0 18px 45px #17324d18;
+      text-align: center
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 22px;
+      display: block;
+      margin-bottom: 18px
+    }
+
+    .hero-art strong {
+      display: block;
+      color: var(--teal);
+      font-size: 1.25rem;
+      margin-bottom: 6px
+    }
+
+    .hero-art p {
+      font-size: .98rem;
+      margin: 0 auto;
+      max-width: 34ch
+    }
+
+    section {
+      padding: 72px 22px
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: auto
+    }
+
+    .intro {
+      max-width: 780px
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 28px
+    }
+
+    .card {
+      border-radius: 22px;
+      background: var(--cream);
+      border: 1px solid #f1eadf;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column
+    }
+
+    .card-photo {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
+      background: #e8f5ef
+    }
+
+    .card-body {
+      padding: 20px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1
+    }
+
+    .card-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 8px
+    }
+
+    .card .emoji {
+      font-size: 1.35rem;
+      line-height: 1
+    }
+
+    .card h3 {
+      color: var(--navy);
+      margin: 0;
+      font-size: 1.15rem
+    }
+
+    .card p {
+      margin: 0
+    }
+
+    .alt {
+      background: #f2f8f5
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center
+    }
+
+    .highlight {
+      background: var(--navy);
+      color: #fff;
+      padding: 28px;
+      border-radius: 26px
+    }
+
+    .highlight h2 {
+      color: #fff
+    }
+
+    .highlight-photo {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      object-position: center 40%;
+      border-radius: 18px;
+      display: block;
+      margin-bottom: 20px
+    }
+
+    .stats {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 20px
+    }
+
+    .stat strong {
+      font-size: 2rem;
+      color: var(--gold);
+      display: block
+    }
+
+    .partners {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px
+    }
+
+    .tag {
+      background: #e8f5ef;
+      color: var(--navy);
+      padding: 10px 15px;
+      border-radius: 24px;
+      font-weight: 700
+    }
+
+    .moments {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 34px
+    }
+
+    .moment {
+      margin: 0;
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--cream);
+      border: 1px solid #f1eadf
+    }
+
+    .moment img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
+      background: #e8f5ef
+    }
+
+    .moment figcaption {
+      padding: 14px 18px;
+      font-size: .94rem;
+      color: var(--navy);
+      font-weight: 700
+    }
+
+    .donate {
+      background: linear-gradient(120deg, #17324d, #205d67);
+      color: #fff;
+      text-align: center
+    }
+
+    .donate h2 {
+      color: #fff
+    }
+
+    .donate p {
+      max-width: 720px;
+      margin: 0 auto 22px
+    }
+
+    .donation-box {
+      max-width: 720px;
+      margin: 28px auto 0;
+      background: #fff;
+      color: var(--ink);
+      padding: 28px;
+      border-radius: 24px;
+      text-align: left
+    }
+
+    .donation-box h3 {
+      color: var(--navy);
+      margin-top: 0
+    }
+
+    .donation-box ul {
+      padding-left: 22px
+    }
+
+    .donation-box li {
+      margin-bottom: 8px
+    }
+
+    .donation-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px
+    }
+
+    footer {
+      background: #10283d;
+      color: #eaf2f3;
+      padding: 35px 22px
+    }
+
+    .foot {
+      max-width: 1120px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap
+    }
+
+    .foot-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    small {
+      color: #b9c9cf
+    }
+
+    .note {
+      font-size: .88rem;
+      color: var(--muted)
+    }
+
+    /* Donation modal card */
+    .donate-modal {
+      padding: 0;
+      border: 0;
+      border-radius: 26px;
+      max-width: 500px;
+      width: calc(100% - 28px);
+      background: #fff;
+      color: var(--ink);
+      box-shadow: 0 24px 64px rgba(16, 40, 61, .38);
+      overflow: hidden;
+    }
+
+    .donate-modal::backdrop {
+      background: rgba(16, 40, 61, .62);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-head {
+      background: linear-gradient(120deg, #e8f5ef 0%, #fff5e6 100%);
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      border-bottom: 1px solid #f1eadf;
+    }
+
+    .modal-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .modal-title {
+      margin: 0;
+      color: var(--navy);
+      font-size: 1.25rem;
+      line-height: 1.2
+    }
+
+    .modal-sub {
+      margin: 2px 0 0;
+      font-size: .86rem;
+      color: var(--teal);
+      font-weight: 700
+    }
+
+    .icon-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid #dce6e2;
+      background: #fff;
+      color: var(--navy);
+      font-size: 1.3rem;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .icon-close:hover {
+      background: var(--cream)
+    }
+
+    .modal-body {
+      padding: 22px
+    }
+
+    .nequi-card {
+      background: linear-gradient(135deg, #17324d 0%, #224a67 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .nequi-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap
+    }
+
+    .nequi-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--nequi-accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: .78rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .nequi-label {
+      font-size: .84rem;
+      color: #cfe2e8
+    }
+
+    .nequi-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .nequi-number {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: .03em;
+      color: var(--gold);
+      line-height: 1.2
+    }
+
+    .copy-btn {
+      background: rgba(255, 255, 255, .15);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, .32);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font: inherit;
+      font-size: .85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color .15s ease;
+    }
+
+    .copy-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, .25)
+    }
+
+    .copy-btn:disabled {
+      opacity: .55;
+      cursor: not-allowed
+    }
+
+    .nequi-meta {
+      margin: 12px 0 0;
+      font-size: .88rem;
+      color: #eaf2f3
+    }
+
+    .copy-status {
+      margin: 8px 0 0;
+      font-size: .82rem;
+      color: var(--gold);
+      font-weight: 700
+    }
+
+    .copy-status:empty {
+      display: none
+    }
+
+    .contact-card {
+      background: var(--cream);
+      border: 1px solid #f1eadf;
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+
+    .contact-card h4 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: 1rem
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .94rem
+    }
+
+    .contact-icon {
+      flex-shrink: 0;
+      width: 22px;
+      text-align: center
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: .82rem;
+      text-transform: uppercase;
+      letter-spacing: .05em
+    }
+
+    .contact-item a {
+      color: var(--teal);
+      font-weight: 700;
+      text-decoration: none
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline
+    }
+
+    .modal-foot {
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .modal-note {
+      margin: 0;
+      font-size: .82rem;
+      color: var(--muted);
+      flex: 1;
+      min-width: 200px
+    }
+
+    @media(max-width:900px) {
+      .cards {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:760px) {
+
+      .hero-inner,
+      .two,
+      .cards,
+      .moments {
+        grid-template-columns: 1fr
+      }
+
+      .links {
+        display: none
+      }
+
+      .hero {
+        padding: 52px 20px
+      }
+
+      section {
+        padding: 52px 20px
+      }
+
+      .brand span {
+        font-size: 1.02rem
+      }
+
+      nav .btn {
+        padding: 10px 16px;
+        font-size: .9rem
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header><nav>
-  <div class="brand"><div class="logo">TU<br>LOGO</div><span>Fundación Sarayu</span></div>
-  <div class="links"><a href="#nosotros">Quiénes somos</a><a href="#programas">Programas</a><a href="#impacto">Nuestro impacto</a><a href="#donar">Donar</a></div>
-  <a class="btn" href="#donar">Quiero donar</a>
-</nav></header>
+  <header>
+    <nav>
+      <a class="brand" href="#">
+        <img class="logo" src="logo.jpeg" alt="Logo Fundación Sarayu" width="52" height="52">
+        <span>Fundación Sarayu</span>
+      </a>
+      <div class="links">
+        <a href="#nosotros">Quiénes somos</a>
+        <a href="#programas">Programas</a>
+        <a href="#impacto">Nuestro impacto</a>
+        <a href="#donar">Donar</a>
+      </div>
+      <button class="btn" type="button" data-open-donate>Quiero donar</button>
+    </nav>
+  </header>
 
-<main>
-<section class="hero">
- <div class="hero-inner">
-  <div><div class="eyebrow">Una oportunidad para construir juntos</div>
-   <h1>Creemos en el poder de crecer juntos.</h1>
-   <p>En Fundación Sarayu trabajamos por el bienestar, la formación y el desarrollo integral de niños, niñas y adolescentes, creando espacios de aprendizaje, cuidado, participación y oportunidades.</p>
-   <a class="btn" href="#donar">Apoya a Sarayu</a>
-  </div>
-  <div class="hero-art"><div class="illustration">🌱 📚 💛</div><strong>Aprender, compartir y transformar</strong><p>Pequeñas acciones pueden abrir grandes oportunidades.</p></div>
- </div>
-</section>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Una oportunidad para construir juntos</div>
+          <h1>Creemos en el poder de crecer juntos.</h1>
+          <p>En Fundación Sarayu trabajamos por el bienestar, la formación y el desarrollo integral de niños, niñas y
+            adolescentes, creando espacios de aprendizaje, cuidado, participación y oportunidades.</p>
+          <button class="btn" type="button" data-open-donate>Apoya a Sarayu</button>
+        </div>
+        <div class="hero-art">
+          <img class="hero-photo" src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.49.34.jpeg"
+            alt="Niños y niñas de Fundación Sarayu sonriendo y compartiendo juntos" width="792" height="649">
+          <strong>Aprender, compartir y transformar</strong>
+          <p>Pequeñas acciones pueden abrir grandes oportunidades.</p>
+        </div>
+      </div>
+    </section>
 
-<section id="nosotros"><div class="wrap two">
- <div class="intro"><div class="eyebrow">Quiénes somos</div><h2>Una comunidad que acompaña y transforma</h2>
- <p>Fundación Sarayu es una iniciativa social comprometida con el bienestar y el desarrollo integral de niños, niñas y adolescentes. A través de procesos pedagógicos, acompañamiento escolar y experiencias recreativas, promovemos el aprendizaje, la convivencia, la participación y el fortalecimiento de habilidades para la vida.</p>
- <p>Nuestro trabajo se construye desde el amor, el respeto, la gratitud y el compromiso con las familias y la comunidad.</p></div>
- <div class="highlight"><h2>Crecer con oportunidades</h2><p>Acompañamos especialmente a niños, niñas y adolescentes entre los 4 y los 15 años mediante experiencias que fortalecen sus capacidades y amplían sus oportunidades.</p></div>
-</div></section>
+    <section id="nosotros">
+      <div class="wrap two">
+        <div class="intro">
+          <div class="eyebrow">Quiénes somos</div>
+          <h2>Una comunidad que acompaña y transforma</h2>
+          <p>Fundación Sarayu es una iniciativa social comprometida con el bienestar y el desarrollo integral de niños,
+            niñas y adolescentes. A través de procesos pedagógicos, acompañamiento escolar y experiencias recreativas,
+            promovemos el aprendizaje, la convivencia, la participación y el fortalecimiento de habilidades para la
+            vida.</p>
+          <p>Nuestro trabajo se construye desde el amor, el respeto, la gratitud y el compromiso con las familias y la
+            comunidad.</p>
+        </div>
+        <div class="highlight">
+          <img class="highlight-photo" src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.48.19.jpeg"
+            alt="Niñas compartiendo juegos al aire libre en un entorno protector" loading="lazy" width="1200"
+            height="1600">
+          <h2>Crecer con oportunidades</h2>
+          <p>Acompañamos especialmente a niños, niñas y adolescentes entre los 4 y los 15 años mediante experiencias que
+            fortalecen sus capacidades y amplían sus oportunidades.</p>
+        </div>
+      </div>
+    </section>
 
-<section class="alt" id="programas"><div class="wrap">
- <div class="eyebrow">Lo que hacemos</div><h2>Programas y espacios Sarayu</h2>
- <div class="cards">
-  <article class="card"><div class="emoji">📚</div><h3>Escuelita Sarayu</h3><p>Refuerzo escolar, apoyo en las tareas y procesos pedagógicos para fortalecer aprendizajes y habilidades cognitivas y sociales.</p></article>
-  <article class="card"><div class="emoji">🍲</div><h3>Comedor Sarayu</h3><p>Un espacio comunitario de acompañamiento y apoyo que busca aportar al bienestar de niños, niñas y familias.</p></article>
-  <article class="card"><div class="emoji">⚽</div><h3>Recreación y deporte</h3><p>Actividades recreodeportivas que promueven el juego, la participación, el trabajo en equipo y la convivencia.</p></article>
-  <article class="card"><div class="emoji">🌿</div><h3>Huerta y ambiente</h3><p>Experiencias de aprendizaje alrededor del cuidado del entorno, la naturaleza y el trabajo colaborativo.</p></article>
-  <article class="card"><div class="emoji">🤝</div><h3>Participación y buen trato</h3><p>Iniciativas que fortalecen el respeto, la solidaridad, el valor de compartir y la construcción de entornos protectores.</p></article>
-  <article class="card"><div class="emoji">💡</div><h3>Voluntariado y acompañamiento</h3><p>Promovemos la vinculación de personas que quieran aportar desde la educación, la psicología y otras áreas afines.</p></article>
- </div>
-</div></section>
+    <section class="alt" id="programas">
+      <div class="wrap">
+        <div class="eyebrow">Lo que hacemos</div>
+        <h2>Programas y espacios Sarayu</h2>
+        <div class="cards">
+          <article class="card">
+            <img class="card-photo" style="object-position:center 35%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.49.09.jpeg"
+              alt="Niños y niñas trabajando en grupo sobre un mapa del mundo en la Escuelita Sarayu" loading="lazy"
+              width="831" height="875">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">📚</span>
+                <h3>Escuelita Sarayu</h3>
+              </div>
+              <p>Refuerzo escolar, apoyo en las tareas y procesos pedagógicos para fortalecer aprendizajes y habilidades
+                cognitivas y sociales.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-photo" style="object-position:center 18%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.51.04%20(1).jpeg"
+              alt="Madre recicladora y niña sonriendo al recibir apoyo alimentario en comunidad" loading="lazy"
+              width="809" height="802">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">🍲</span>
+                <h3>Comedor Sarayu</h3>
+              </div>
+              <p>Un espacio comunitario de acompañamiento y apoyo que busca aportar al bienestar de niños, niñas y
+                familias.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-photo" style="object-position:center 65%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.51.34.jpeg"
+              alt="Niños y niñas participando en jornada recreodeportiva de natación" loading="lazy" width="778"
+              height="574">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">⚽</span>
+                <h3>Recreación y deporte</h3>
+              </div>
+              <p>Actividades recreodeportivas que promueven el juego, la participación, el trabajo en equipo y la
+                convivencia.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-photo" style="object-position:center 50%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.51.41.jpeg"
+              alt="Niños y niñas sembrando en la huerta comunitaria de Fundación Sarayu" loading="lazy" width="474"
+              height="665">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">🌿</span>
+                <h3>Huerta y ambiente</h3>
+              </div>
+              <p>Experiencias de aprendizaje alrededor del cuidado del entorno, la naturaleza y el trabajo colaborativo.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-photo" style="object-position:center 35%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.51.04.jpeg"
+              alt="Niños y niñas realizando una actividad artística colaborativa con pinturas" loading="lazy"
+              width="752" height="751">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">🤝</span>
+                <h3>Participación y buen trato</h3>
+              </div>
+              <p>Iniciativas que fortalecen el respeto, la solidaridad, el valor de compartir y la construcción de
+                entornos protectores.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="card-photo" style="object-position:center 18%"
+              src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.48.52.jpeg"
+              alt="Profesional realizando valoración de salud visual a un adolescente" loading="lazy" width="863"
+              height="879">
+            <div class="card-body">
+              <div class="card-title"><span class="emoji" aria-hidden="true">💡</span>
+                <h3>Voluntariado y acompañamiento</h3>
+              </div>
+              <p>Promovemos la vinculación de personas que quieran aportar desde la educación, la salud, la psicología y
+                otras áreas afines.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="impacto"><div class="wrap two">
- <div><div class="eyebrow">Trabajo en comunidad</div><h2>Las alianzas hacen posible avanzar</h2>
- <p>Hemos fortalecido nuestro trabajo mediante articulaciones y apoyos que permiten ampliar las oportunidades para la comunidad:</p>
- <div class="partners"><span class="tag">IDRD</span><span class="tag">Fundación PLAN</span><span class="tag">TransMilenio</span><span class="tag">Fundación Suizo Colombiana</span><span class="tag">Aire Urbano</span></div>
- <p class="note">Estas alianzas y apoyos han incluido espacios recreodeportivos, procesos de vinculación escolar, iniciativas de huerta y donaciones de mobiliario, papelería y equipos para fortalecer las actividades.</p>
- </div>
- <div class="highlight"><h2>Un impacto que se construye en equipo</h2><p>En materiales institucionales anteriores se reportó un alcance de 68 niños, niñas y adolescentes y 100 familias recicladoras. Seguimos trabajando para fortalecer y dar continuidad a los procesos comunitarios.</p><div class="stats"><div class="stat"><strong>68</strong><span>niños, niñas y adolescentes</span></div><div class="stat"><strong>100</strong><span>familias recicladoras</span></div></div></div>
-</div></section>
+    <section id="impacto">
+      <div class="wrap">
+        <div class="two">
+          <div>
+            <div class="eyebrow">Trabajo en comunidad</div>
+            <h2>Las alianzas hacen posible avanzar</h2>
+            <p>Hemos fortalecido nuestro trabajo mediante articulaciones y apoyos que permiten ampliar las oportunidades
+              para la comunidad:</p>
+            <div class="partners">
+              <span class="tag">IDRD</span>
+              <span class="tag">Fundación PLAN</span>
+              <span class="tag">TransMilenio</span>
+              <span class="tag">Fundación Suizo Colombiana</span>
+              <span class="tag">Aire Urbano</span>
+            </div>
+            <p class="note">Estas alianzas y apoyos han incluido espacios recreodeportivos, procesos de vinculación
+              escolar, iniciativas de huerta y donaciones de mobiliario, papelería y equipos para fortalecer las
+              actividades.</p>
+          </div>
+          <div class="highlight">
+            <h2>Un impacto que se construye en equipo</h2>
+            <p>En materiales institucionales anteriores se reportó un alcance de 68 niños, niñas y adolescentes y 100
+              familias recicladoras. Seguimos trabajando para fortalecer y dar continuidad a los procesos comunitarios.
+            </p>
+            <div class="stats">
+              <div class="stat"><strong>68</strong><span>niños, niñas y adolescentes</span></div>
+              <div class="stat"><strong>100</strong><span>familias recicladoras</span></div>
+            </div>
+          </div>
+        </div>
 
-<section class="donate" id="donar"><div class="wrap">
- <div class="eyebrow" style="color:#f4c65e">Súmate a esta causa</div><h2>Tu apoyo puede transformar oportunidades</h2>
- <p>Con tu aporte podemos fortalecer los espacios pedagógicos, recreativos y comunitarios de Fundación Sarayu. Cada contribución suma para que más niños, niñas y familias encuentren acompañamiento y oportunidades.</p>
- <a class="btn" href="#como-donar">Quiero hacer una donación</a>
- <div class="donation-box" id="como-donar"><h3>¿Cómo puedes apoyar?</h3>
-  <ul><li><strong>Plan Padrino:</strong> aporte sugerido de $60.000 mensuales para apoyar la continuidad de los procesos.</li>
-  <li><strong>Donaciones en especie:</strong> materiales escolares, papelería, mobiliario, equipos y elementos útiles para las actividades.</li>
-  <li><strong>Voluntariado:</strong> comparte tus conocimientos y tiempo en procesos educativos y comunitarios.</li></ul>
-  <p><strong>Para activar el botón de pago:</strong> reemplaza el enlace de este botón por el enlace oficial de donación, transferencia o pasarela de pagos de la Fundación.</p>
-  <a class="btn" href="mailto:AGREGAR_CORREO_DE_SARAYU?subject=Quiero%20apoyar%20a%20Fundaci%C3%B3n%20Sarayu">Contactar para donar</a>
-  <p class="note">El correo de contacto debe actualizarse antes de publicar la página.</p>
- </div>
-</div></section>
-</main>
-<footer><div class="foot"><div><strong>Fundación Sarayu</strong><br>Bienestar · Formación · Desarrollo integral</div><div>Dirección: Calle 142 Bis A #140A-17<br><small>Agregar aquí teléfono, correo y redes sociales oficiales.</small></div><small>© Fundación Sarayu</small></div></footer>
-</body></html>
+        <div class="moments">
+          <figure class="moment">
+            <img style="object-position:center 42%" src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.50.01.jpeg"
+              alt="Niños y niñas explorando libros en jornada de lectura junto a Aire Urbano" loading="lazy" width="861"
+              height="829">
+            <figcaption>Jornadas de lectura y espacios pedagógicos junto a nuestros aliados.</figcaption>
+          </figure>
+          <figure class="moment">
+            <img style="object-position:center 60%" src="imagenes/WhatsApp%20Image%202026-12-29%20at%2009.51.37.jpeg"
+              alt="Niños y niñas asistiendo a una presentación cultural en teatro" loading="lazy" width="474"
+              height="388">
+            <figcaption>Salidas culturales y experiencias que amplían horizontes para niños y niñas.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="donate" id="donar">
+      <div class="wrap">
+        <div class="eyebrow" style="color:#f4c65e">Súmate a esta causa</div>
+        <h2>Tu apoyo puede transformar oportunidades</h2>
+        <p>Con tu aporte podemos fortalecer los espacios pedagógicos, recreativos y comunitarios de Fundación Sarayu.
+          Cada contribución suma para que más niños, niñas y familias encuentren acompañamiento y oportunidades.</p>
+        <button class="btn" type="button" data-open-donate>Quiero hacer una donación</button>
+        <div class="donation-box" id="como-donar">
+          <h3>¿Cómo puedes apoyar?</h3>
+          <ul>
+            <li><strong>Plan Padrino:</strong> aporte sugerido de $60.000 mensuales para apoyar la continuidad de los
+              procesos.</li>
+            <li><strong>Donaciones en especie:</strong> materiales escolares, papelería, mobiliario, equipos y elementos
+              útiles para las actividades.</li>
+            <li><strong>Voluntariado:</strong> comparte tus conocimientos y tiempo en procesos educativos y
+              comunitarios.</li>
+          </ul>
+          <div class="donation-actions">
+            <button class="btn" type="button" data-open-donate>Ver Nequi y datos de contacto</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div class="foot-brand">
+        <img class="logo logo-sm" src="logo.jpeg" alt="Logo Fundación Sarayu" width="42" height="42">
+        <div><strong>Fundación Sarayu</strong><br>Bienestar · Formación · Desarrollo integral</div>
+      </div>
+      <div>
+        Dirección: <span id="footer-address">Calle 142 Bis A #140A-17</span><br>
+        <small id="footer-contact">Tel/Nequi y correo pendientes por confirmar.</small>
+      </div>
+      <small>© Fundación Sarayu</small>
+    </div>
+  </footer>
+
+  <dialog class="donate-modal" id="donate-modal" aria-labelledby="donate-modal-title">
+    <div class="modal-head">
+      <div class="modal-brand">
+        <img class="logo logo-sm" src="logo.jpeg" alt="Logo Fundación Sarayu" width="42" height="42">
+        <div>
+          <h3 class="modal-title" id="donate-modal-title">Apoya a Fundación Sarayu</h3>
+          <p class="modal-sub">Datos para donaciones y contacto</p>
+        </div>
+      </div>
+      <button class="icon-close" type="button" id="close-donate-modal"
+        aria-label="Cerrar ventana de donación">&times;</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="nequi-card">
+        <div class="nequi-top">
+          <span class="nequi-badge">Nequi</span>
+          <span class="nequi-label">Transferencia directa</span>
+        </div>
+        <div class="nequi-row">
+          <div class="nequi-number" id="modal-nequi-number">Por confirmar</div>
+          <button class="copy-btn" type="button" id="copy-nequi-btn">Copiar número</button>
+        </div>
+        <p class="nequi-meta">Titular: <strong id="modal-nequi-holder">Fundación Sarayu</strong></p>
+        <p class="copy-status" id="copy-nequi-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="contact-card">
+        <h4>Datos de contacto</h4>
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📱</span>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <span id="modal-phone">Por confirmar</span>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <div>
+              <strong>Correo electrónico</strong>
+              <span id="modal-email">Por confirmar</span>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <span id="modal-address">Calle 142 Bis A #140A-17</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="modal-foot">
+        <p class="modal-note">Aporte sugerido Plan Padrino: $60.000/mes, o el valor voluntario que desees donar.</p>
+        <button class="btn btn-secondary" type="button" id="dismiss-donate-modal">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    // Actualiza aquí los datos oficiales de donación y contacto de Fundación Sarayu
+    const DONATION_CONFIG = {
+      nequiNumber: '3125014094',               // Ej: '300 123 4567'
+      nequiHolder: 'Fundación Sarayu',
+      phoneDisplay: '3125014094',              // Ej: '+57 300 123 4567'
+      whatsappDigits: '573125014094',            // Solo dígitos con código de país, ej: '573001234567'
+      email: 'escuelitasarayu2023@gmail.com',                     // Ej: 'contacto@fundacionsarayu.org'
+      address: 'Calle 142 Bis A #140A-17'
+    };
+
+    (function initDonationModal() {
+      const modal = document.getElementById('donate-modal');
+      const openButtons = document.querySelectorAll('[data-open-donate]');
+      const closeBtn = document.getElementById('close-donate-modal');
+      const dismissBtn = document.getElementById('dismiss-donate-modal');
+      const nequiEl = document.getElementById('modal-nequi-number');
+      const holderEl = document.getElementById('modal-nequi-holder');
+      const copyBtn = document.getElementById('copy-nequi-btn');
+      const copyStatus = document.getElementById('copy-nequi-status');
+      const phoneEl = document.getElementById('modal-phone');
+      const emailEl = document.getElementById('modal-email');
+      const addressEl = document.getElementById('modal-address');
+      const footerAddress = document.getElementById('footer-address');
+      const footerContact = document.getElementById('footer-contact');
+
+      let lastTrigger = null;
+
+      const cleanDigits = (value) => (value || '').replace(/\D+/g, '');
+      const nequiDigits = cleanDigits(DONATION_CONFIG.nequiNumber);
+
+      holderEl.textContent = DONATION_CONFIG.nequiHolder || 'Fundación Sarayu';
+      addressEl.textContent = DONATION_CONFIG.address;
+      footerAddress.textContent = DONATION_CONFIG.address;
+
+      if (nequiDigits.length >= 7) {
+        nequiEl.textContent = DONATION_CONFIG.nequiNumber;
+        copyBtn.disabled = false;
+      } else {
+        nequiEl.textContent = 'Pendiente por confirmar';
+        copyBtn.disabled = true;
+        copyBtn.title = 'Agrega el número oficial de Nequi en DONATION_CONFIG';
+      }
+
+      const waDigits = cleanDigits(DONATION_CONFIG.whatsappDigits || DONATION_CONFIG.phoneDisplay);
+      if (DONATION_CONFIG.phoneDisplay && waDigits.length >= 7) {
+        const waLink = document.createElement('a');
+        waLink.href = 'https://wa.me/' + waDigits + '?text=' + encodeURIComponent('Hola, quiero apoyar a Fundación Sarayu.');
+        waLink.target = '_blank';
+        waLink.rel = 'noopener noreferrer';
+        waLink.textContent = DONATION_CONFIG.phoneDisplay;
+        phoneEl.textContent = '';
+        phoneEl.appendChild(waLink);
+      } else {
+        phoneEl.textContent = DONATION_CONFIG.phoneDisplay || 'Pendiente por confirmar';
+      }
+
+      if (DONATION_CONFIG.email) {
+        const mailLink = document.createElement('a');
+        mailLink.href = 'mailto:' + DONATION_CONFIG.email + '?subject=' + encodeURIComponent('Quiero apoyar a Fundación Sarayu');
+        mailLink.textContent = DONATION_CONFIG.email;
+        emailEl.textContent = '';
+        emailEl.appendChild(mailLink);
+      } else {
+        emailEl.textContent = 'Pendiente por confirmar';
+      }
+
+      const footerParts = [];
+      if (DONATION_CONFIG.phoneDisplay) footerParts.push('Tel/WhatsApp: ' + DONATION_CONFIG.phoneDisplay);
+      if (DONATION_CONFIG.email) footerParts.push(DONATION_CONFIG.email);
+      if (footerParts.length > 0) {
+        footerContact.textContent = footerParts.join(' · ');
+      }
+
+      function openModal(trigger) {
+        lastTrigger = trigger || null;
+        copyStatus.textContent = '';
+        if (typeof modal.showModal === 'function') {
+          if (!modal.open) modal.showModal();
+        } else {
+          modal.setAttribute('open', '');
+        }
+      }
+
+      function closeModal() {
+        if (typeof modal.close === 'function' && modal.open) {
+          modal.close();
+        } else {
+          modal.removeAttribute('open');
+        }
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+      }
+
+      openButtons.forEach((btn) => {
+        btn.addEventListener('click', () => openModal(btn));
+      });
+
+      closeBtn.addEventListener('click', closeModal);
+      dismissBtn.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', (event) => {
+        if (event.target === modal) closeModal();
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        if (nequiDigits.length < 7) return;
+        try {
+          await navigator.clipboard.writeText(nequiDigits);
+          copyStatus.textContent = '¡Número de Nequi copiado!';
+        } catch {
+          copyStatus.textContent = 'Copia el número manualmente: ' + DONATION_CONFIG.nequiNumber;
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
